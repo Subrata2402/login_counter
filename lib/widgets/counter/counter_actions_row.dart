@@ -20,6 +20,14 @@ class CounterActionsRow extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         CounterActionButton(
+          onPressed: onIncrement,
+          icon: Icons.add_rounded,
+          label: 'Increment',
+          color: AppColors.success,
+          shadowColor: AppColors.success.withValues(alpha: 0.3),
+        ),
+        const SizedBox(width: 24),
+        CounterActionButton(
           onPressed: onDecrement,
           icon: Icons.remove_rounded,
           label: 'Decreament',
@@ -33,14 +41,6 @@ class CounterActionsRow extends StatelessWidget {
           label: 'Reset',
           color: AppColors.warning,
           shadowColor: AppColors.warning.withValues(alpha: 0.3),
-        ),
-        const SizedBox(width: 24),
-        CounterActionButton(
-          onPressed: onIncrement,
-          icon: Icons.add_rounded,
-          label: 'Increment',
-          color: AppColors.success,
-          shadowColor: AppColors.success.withValues(alpha: 0.3),
         ),
       ],
     );
